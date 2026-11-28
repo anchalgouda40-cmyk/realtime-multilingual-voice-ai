@@ -6,11 +6,11 @@ An end-to-end web application providing real-time multilingual Speech-to-Text (S
 
 ## 📸 Application Screenshots
 
-### 1. Real-time Multilingual Speech-to-Text Dashboard
-![Real-time Dashboard](screenshots/dashboard_live.png)
+### 1. Live Multilingual STT/TTS Dashboard & CRUD History (Running on FastAPI)
+![Live Running Dashboard](screenshots/live_dashboard_running.png)
 
-### 2. Database History & Full CRUD Management
-![CRUD History Table](screenshots/crud_history.png)
+### 2. FastAPI OpenAPI / Swagger Endpoints
+![FastAPI Swagger Docs](screenshots/fastapi_swagger_docs.png)
 
 ---
 
